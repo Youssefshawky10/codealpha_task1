@@ -1,0 +1,38 @@
+============================================================
+Packet Number : 1
+
+Source IP     : 192.168.1.15
+
+Destination IP: 142.250.183.78
+
+Protocol      : TCP
+
+Source Port   : 55120
+
+Destination   : 443
+
+Packet Length : 74 Bytes
+
+Payload (First 32 Bytes)
+
+b'E\x00\x00<\x9c\xd4@\x00@\x06'
+============================================================
+
+Packet Number : 2
+
+Source IP     : 192.168.1.15
+
+Destination IP: 8.8.8.8
+
+Protocol      : UDP
+
+Source Port   : 52874
+
+Destination   : 53
+
+Packet Length : 82 Bytes
+
+Payload (First 32 Bytes)
+
+b'E\x00\x00D\x00\x01'
+============================================================
